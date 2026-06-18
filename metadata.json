@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh AS Corporation",
+  "description": "Premium B2B exporter of fresh vegetables, fruits, and organic agricultural products from Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
